@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Uniabuja integrated portal">
-  <title>Dashboard || Uniabuja - Portal</title>
+  <title>Dashboard || Premier University - Portal</title>
   <link rel="icon" type="image/png" href="{{asset('assets/images/logo/Uniabuja.png')}}">
   <link rel="preconnect" href="{{url('https://fonts.googleapis.com/')}}">
   <link rel="preconnect" href="{{url('https://fonts.gstatic.com/')}}" crossorigin>
@@ -69,8 +69,7 @@
         
         <a class="flex items-center" href="{{route('login.get')}}">
           <img src="{{asset('assets/images/logo/banner (1).png')}}" class="black_logo" alt="logo">
-          <img src="{{asset('assets/images/logo/banner (1).png')}}" class="white_logo" alt="logo">
-          {{-- <span class="ltr:ml-3 rtl:mr-3 text-xl font-Inter font-bold text-slate-900 dark:text-white">Uniabuja</span> --}}
+          {{-- <span class="ltr:ml-3 rtl:mr-3 text-xl font-Inter font-bold text-slate-900 dark:text-white">Premier University</span> --}}
         </a>
         <!-- Sidebar Type Button -->
         <div id="sidebar_type" class="cursor-pointer text-slate-900 dark:text-white text-lg">

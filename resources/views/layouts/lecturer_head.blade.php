@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Uniabuja integrated portal">
-  <title>Dashboard || Uniabuja - Portal</title>
+  <title>Dashboard || Premier University - Portal</title>
   <link rel="icon" type="image/png" href="{{asset('assets/images/logo/Uniabuja.png')}}">
   <link rel="preconnect" href="{{url('https://fonts.googleapis.com/')}}">
   <link rel="preconnect" href="{{url('https://fonts.gstatic.com/')}}" crossorigin>

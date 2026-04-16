@@ -1,17 +1,10 @@
 Admin Logins
 url: 127.0.0.1:8000/lecturer/admin
-
-email: eliezersunny@gmail.com password: 12345
-email: paulsontsemaye@paulsontsemaye.com password: 12345
-
+email: admin1@gmail.com password: 12345
 
 Lecturer Logins
 url: 127.0.0.1:8000/lecturer
-
-email: eliezersunny@eliezersunny.com password: 12345
-email: paulsontsemaye@paulsontsemaye.com password: 12345
-email: priceless@priceless.com password: 12345
-
+email: estiaksazid@gmail.com password: 12345
 
 Student Logins
 url: 127.0.0.1:8000

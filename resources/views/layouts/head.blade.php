@@ -9,7 +9,7 @@
  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Uniabuja integrated portal">
-  <title>Dashboard || Uniabuja - Portal</title>
+  <title>Dashboard || Premier University - Portal</title>
   <link rel="icon" type="image/png" href="{{asset('assets/images/logo/Uniabuja.png')}}">
   <link rel="preconnect" href="{{url('https://fonts.googleapis.com/')}}">
   <link rel="preconnect" href="{{url('https://fonts.gstatic.com/')}}" crossorigin>
@@ -387,7 +387,6 @@
               <div class="flex items-center md:space-x-4 space-x-4 rtl:space-x-reverse vertical-box">
                 <a href="{{route('login.get')}}" class="mobile-logo xl:hidden inline-block">
                   <img src="{{asset('assets/images/logo/banner (1).png')}}" class="black_logo w-1/2" alt="logo">
-                    <img src="{{asset('assets/images/logo/banner (1).png')}}" class="white_logo w-1/2" alt="logo">
                 </a>
                 <button class="smallDeviceMenuController open-sdiebar-controller hidden xl:hidden md:inline-block">
                   <iconify-icon class="leading-none bg-transparent relative text-xl top-[2px] text-slate-900 dark:text-white" icon="heroicons-outline:menu-alt-3"></iconify-icon>
